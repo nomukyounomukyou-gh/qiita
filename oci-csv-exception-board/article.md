@@ -10,6 +10,25 @@
 
 [構成コード・アプリのソース・サンプルCSV（GitHub）](https://github.com/nomukyounomukyou-gh/qiita/tree/main/oci-csv-exception-board)
 
+## アプリの画面と操作の流れ
+
+以下は、実装した画面をローカルで起動し、公開用の架空データで操作したときのキャプチャです。
+
+**1. CSVの取込結果と欠員の根拠を確認する**
+
+「最近の取込」では、CSVの3行から2件の欠員が見つかったことを確認できます。
+左の一覧から北拠点を選ぶと、右の詳細に「必要20名・確定12名・不足8名」と、その根拠になったCSVのファイル名が表示されます。
+
+![配員ボードの全体画面。取込3行・例外2件と、北拠点の8名不足の判定根拠を表示](https://raw.githubusercontent.com/nomukyounomukyou-gh/qiita/858bd96ce406c0ad138807daacc66c1a0841c092/oci-csv-exception-board/images/staffing-board.png)
+
+**2. 担当者を割り当て、対応の完了を記録する**
+
+詳細画面で担当者を入力し、状態を「対応中」にして保存します。
+応援の手配が済んだら、結果をメモに残して「完了」に更新します。
+対応履歴で、誰が担当し、いつ状態が変わったかを確認できます。
+
+![北拠点の案件詳細。担当者と完了時のメモ、未対応から対応中、対応中から完了への変更履歴を表示](https://raw.githubusercontent.com/nomukyounomukyou-gh/qiita/858bd96ce406c0ad138807daacc66c1a0841c092/oci-csv-exception-board/images/staffing-complete.png)
+
 ## CSVの到着から手配完了までの構成
 
 ```mermaid
