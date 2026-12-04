@@ -1,0 +1,4 @@
+branch,equipment_id,damaged,photo_attached
+北拠点,EQ-101,true,false
+東拠点,EQ-102,true,true
+西拠点,EQ-103,false,false

@@ -1,0 +1,13 @@
+.local/
+node_modules/
+dist/
+__pycache__/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.tfstate*
+*.tfvars
+*.tfvars.json
+*.tfplan

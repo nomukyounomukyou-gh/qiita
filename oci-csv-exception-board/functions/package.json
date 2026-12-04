@@ -1,0 +1,11 @@
+{
+  "name": "csv-exception-importer",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "csv-parse": "7.0.3",
+    "oci-common": "2.144.0",
+    "oci-objectstorage": "2.144.0",
+    "oracledb": "6.10.0"
+  }
+}

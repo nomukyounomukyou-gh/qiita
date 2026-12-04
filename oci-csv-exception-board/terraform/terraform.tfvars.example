@@ -1,0 +1,22 @@
+# HCL reference. For the article commands, use config.example.json at the project root.
+# Supply private configuration for a new, isolated environment.
+region               = ""
+identity_region      = null
+tenancy_ocid         = ""
+user_ocid            = ""
+fingerprint          = ""
+private_key_path     = ""
+compartment_id       = ""
+compartment_name     = ""
+availability_domain  = ""
+vcn_cidr             = ""
+public_subnet_cidr   = ""
+app_subnet_cidr      = ""
+db_subnet_cidr       = ""
+demo_cidr            = ""
+name                 = ""
+# db_admin_password, db_app_password and db_worker_password are required.
+web_image             = ""
+function_archive_path = ""
+enable_events         = false
+enable_https_demo     = false
